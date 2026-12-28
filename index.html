@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Assignment 40-60</title>
+</head>
+<body>
+
+<h1>JavaScript Assignment Chapters 40-60</h1>
+
+<h2>Task 40 - Switch Statement</h2>
+<input type="number" id="food" placeholder="Enter 1, 2 or 3">
+<button onclick="showPrice()">Show Price</button>
+<p id="price"></p>
+
+<h2>Task 41 - While Loop</h2>
+<button onclick="printNumbers()">Print Numbers</button>
+<p id="numbers"></p>
+
+<h2>Task 42 - Do While Loop</h2>
+<button onclick="checkPassword()">Enter Password</button>
+<p id="passwordResult"></p>
+
+<h2>Task 43 - External JavaScript</h2>
+<p>Welcome to JavaScript Assignment</p>
+
+<h2>Task 44 - Link Event</h2>
+<a href="https://google.com" id="myLink">Click Here</a>
+<p id="linkMessage"></p>
+
+<h2>Task 45 - Button Event</h2>
+<p id="myPara">Original Paragraph</p>
+<button onclick="changeText()">Change Text</button>
+
+<hr>
+
+<h2>Mini Assignment A - Restaurant Ordering System</h2>
+<button onclick="restaurantOrder()">Place Order</button>
+<p id="orderResult"></p>
+
+<hr>
+
+<h2>Task 46 - Mouse Events</h2>
+<div id="box"
+     onmouseover="mouseOver()"
+     onmouseout="mouseOut()"
+     style="width:200px;padding:30px;border:1px solid black;">
+     Move Mouse Here
+</div>
+
+<h2>Task 47 - Live Input</h2>
+<input type="text" id="liveInput"
+       oninput="showInput()" placeholder="Type something">
+<p id="liveText"></p>
+
+<h2>Task 48 - Focus and Blur</h2>
+<input type="text" id="focusInput"
+       onfocus="focusEvent()" onblur="blurEvent()"
+       placeholder="Enter your name">
+<p id="error"></p>
+
+<h2>Task 49 - Registration Form</h2>
+<form id="simpleForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="pass" placeholder="Password" required>
+    <button type="submit">Submit</button>
+</form>
+<p id="formResult"></p>
+
+<h2>Task 50 - Setting Field Values</h2>
+<input type="text" id="profile" placeholder="Your Name">
+<button onclick="setValue()">Set Name</button>
+
+<hr>
+
+<h2>Mini Assignment B - Interactive Registration</h2>
+<form id="registerForm">
+    <input type="text" id="regName" placeholder="Name" required>
+    <p id="nameError"></p>
+
+    <p id="preview">Name Preview</p>
+
+    <input type="email" id="regEmail" placeholder="Email" required>
+    <p id="emailError"></p>
+
+    <input type="password" id="regPass" placeholder="Password" required>
+    <p id="passError"></p>
+
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+</form>
+<p id="registerResult"></p>
+
+<hr>
+
+<h2>Task 51 - Update Paragraph</h2>
+<p id="p51">Old Paragraph</p>
+<button onclick="updatePara()">Update</button>
+
+<h2>Task 52 - Multiple Paragraphs</h2>
+<p class="para52">First Paragraph</p>
+<p class="para52">Second Paragraph</p>
+<p class="para52">Third Paragraph</p>
+<button onclick="updateSecond()">Update Second</button>
+
+<h2>Task 53 - DOM Selection</h2>
+<p id="domPara">DOM Practice</p>
+<button onclick="domSelection()">Check DOM</button>
+
+<h2>Task 54 - Finding Children</h2>
+<div id="parent54">
+    <p>Child One</p>
+    <p>Child Two</p>
+    <p>Child Three</p>
+</div>
+<button onclick="findChildren()">Show Children</button>
+<p id="childResult"></p>
+
+<h2>Task 55 - Finding Siblings</h2>
+<ul>
+    <li>Apple</li>
+    <li id="banana">Banana</li>
+    <li>Mango</li>
+</ul>
+<button onclick="findSiblings()">Show Siblings</button>
+<p id="siblingResult"></p>
+
+<hr>
+
+<h2>Mini Assignment C - Dynamic FAQ</h2>
+<div class="faq">
+    <button onclick="toggleFAQ(this)">What is HTML?</button>
+    <p hidden>HTML is used to create web pages.</p>
+
+    <button onclick="toggleFAQ(this)">What is CSS?</button>
+    <p hidden>CSS is used to style web pages.</p>
+
+    <button onclick="toggleFAQ(this)">What is JavaScript?</button>
+    <p hidden>JavaScript makes websites interactive.</p>
+</div>
+
+<hr>
+
+<h2>Task 56 - Finding Parents</h2>
+<div id="grandparent">
+    <section>
+        <p id="child56">Nested Paragraph</p>
+    </section>
+</div>
+<button onclick="findParents()">Find Parents</button>
+<p id="parentResult"></p>
+
+<h2>Task 57 - Product Card</h2>
+<div class="product">
+    <h3>Headphones</h3>
+    <p>Price: Rs. 2500</p>
+    <button onclick="showProduct(this)">Show Product</button>
+</div>
+<p id="productResult"></p>
+
+<h2>Task 58 - Child Nodes</h2>
+<ul id="list58">
+    <li>Red</li>
+    <li>Green</li>
+    <li>Blue</li>
+</ul>
+<button onclick="showNodes()">Show Nodes</button>
+<p id="nodeResult"></p>
+
+<h2>Task 59 - Navigation Siblings</h2>
+<ul id="navigation">
+    <li>Home</li>
+    <li id="about">About</li>
+    <li>Services</li>
+    <li>Contact</li>
+</ul>
+<button onclick="highlightNav()">Highlight About</button>
+<p id="navResult"></p>
+
+<h2>Task 60 - DOM Traversal</h2>
+<div id="container60">
+    <p>First Child</p>
+    <p id="middle">Middle Child</p>
+    <p>Last Child</p>
+</div>
+<button onclick="updateDOM()">Update DOM</button>
+
+<hr>
+
+<h2>Mini Assignment D - Product Listing</h2>
+
+<div class="productCard">
+    <h3>Keyboard</h3>
+    <p class="productPrice">Rs. 1800</p>
+    <button onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="productCard">
+    <h3>Mouse</h3>
+    <p class="productPrice">Rs. 900</p>
+    <button onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="productCard">
+    <h3>Monitor</h3>
+    <p class="productPrice">Rs. 22000</p>
+    <button onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<h3>Cart Summary</h3>
+<ul id="cart"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
